@@ -1,3 +1,6 @@
   * [Home](./Home)
   * [Create a wiki](./Create-a-github-wiki-for-your-repository)
     * [Create a wiki](./Create-a-github-wiki-for-your-repository)
+    * [The structur](./Create-a-github-wiki-for-your-repository#the-structur-of-a-github-wiki)
+    * [References](./Create-a-github-wiki-for-your-repository#references-inside-the-wiki)
+    * [Embedding images](./Create-a-github-wiki-for-your-repository#embedding-of-graphics-in-a-wiki-page)
