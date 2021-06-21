@@ -20,7 +20,7 @@ So we have to clone it from the command line:
 
 1. create subdirectory 'wiki' (or any other prefered name...) on your local machine
     ```bash
-    md wiki
+    mkdir wiki
     ```
 2. If this directory is inside the local path of the repository, the wiki is for, 
    **don't forget** to add the directory to the .gitignore file.
