@@ -63,7 +63,7 @@ in alphabetical order in the *Pages* pane on the right of the wiki. As soon as a
 user-specific sidebar has been defined, the *Pages* pane is collapsed by default. 
 
 
-#### References inside the wiki
+### References inside the wiki
 
 To build a references inside a document to another page in the wiki just use the
 filename ('-' instead of spaces but **WITHOUT** extension):
@@ -73,7 +73,7 @@ filename ('-' instead of spaces but **WITHOUT** extension):
 will output a link with the text *'A Special description'* and the href 
 `A-Special-description.md`. This referencing can also be used in the `_Sidebar.md`.
 
-#### Embedding of graphics in a wiki page
+### Embedding of graphics in a wiki page
 
 In principle, graphics from any absolute source can be included, but it is more 
 interesting to include graphics that are part of the documentation.
