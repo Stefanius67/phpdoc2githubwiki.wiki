@@ -44,17 +44,24 @@ format at this point, as this format is generated with the template presented he
 
 All pages displayed in the wiki are located in the root of the wiki-repository!
 
+> **Note:**  
+> Although github-wiki also finds documents in subdirectories, it is not recommended 
+> to work with a directory structure because github-wiki resolves internal links both 
+> within the documents and in the sidebar directly to the root directory.  
+> In addition, documents with the same name in different folders are always brought to 
+> the first document found (also in the 'Pages' list)
+
 the file name of a document is also the heading of the respective page, whereby 
 spaces in the title are represented by '-' characters in the file name and the 
 file-extension is supressed.  
 
 A wiki can contain three special files:
-1. Home.md:  the Starting Page of the wiki
+1. `Home.md`:  the Starting Page of the wiki
    This is the page created, when setup a wiki. 
-2. _Sidebar.md: a user defined sidebar
+2. `_Sidebar.md`: a user defined sidebar
    Can be created manualy in the wiki-repository or from the wiki page on
    https://github.com: (`[+ Add a custom sidebar]` on the right of the wiki-page
-3. _Footer.md: a user defined footer
+3. `_Footer.md`: a user defined footer
    Can be created manualy in the wiki-repository or from the wiki page on
    https://github.com: (`[+ Add a custom footer]` on the bottom of the wiki-page
 
