@@ -25,10 +25,10 @@ For a basic configuration, the template must be adapted or supplemented as follo
     <version number="latest">
         <api>
             <source dsn="[Base path to the project]">
-				<path>[First File or directory to scan]</path>
-				<path>[Second File or directory to scan]</path>
-				<path>[...]</path>
-				<path>[N-th File or directory to scan]</path>
+                <path>[First File or directory to scan]</path>
+                <path>[Second File or directory to scan]</path>
+                <path>[...]</path>
+                <path>[N-th File or directory to scan]</path>
             </source>
         </api>
     </version>
