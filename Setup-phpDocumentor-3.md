@@ -13,8 +13,8 @@ Download `phpDocumentor.phar` file of the latest release from https://github.com
    [unix.stackexchange.com](https://unix.stackexchange.com/questions/36871/where-should-a-local-executable-be-placed)), 
    remove the .phar extension and make sure it has the `-x` permission. If necessary, you can rename the file in 
    order to simplify the call or to be able to run different versions on the same machine (e.g. phpdoc30). 
-2. On a windows machine:
+2. On a windows machine:  
    **!! TODO !!**
 
-Now you should be able to call the phpDocumentor from everywhere 
+Now you should be able to call the phpDocumentor from any directory on your system.
    
