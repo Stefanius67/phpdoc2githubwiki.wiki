@@ -23,7 +23,8 @@ So we have to clone it from the command line:
     mkdir wiki
     ```
 2. If this directory is inside the local path of the repository, the wiki is for, 
-   **don't forget** to add the directory to the .gitignore file.
+   **don't forget** to add the creatged wiki-repository directory (here 
+   `<mypath>/phpdoc2githubwiki/wiki/phpdoc2githubwiki.wiki`) to the .gitignore file.
 3. change to the directory
     ```bash
     cd wiki
