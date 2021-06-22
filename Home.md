@@ -8,3 +8,7 @@ Guided by the motto of phpDocumentor
 github goes one step further with its wiki and provides code and documentation 
 to keep at one central location. It gives the possibility of creating a clear 
 documentation with simple means.
+
+
+
+* continue with **[Create a wiki](./Create-a-github-wiki-for-your-repository)**
