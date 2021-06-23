@@ -38,7 +38,7 @@ After cloned it once, we can open the *github desktop app* and add the repositor
 with `File - add local repository`. From now we can perform any operations 
 (fetch, commit, pull, push,...) within the App.
 
-### The structur of a github wiki
+### The structure of a github wiki
 
 Although github-wiki supports other formats, I will only deal with the Markdwon 
 format at this point, as this format is generated with the template presented here. 
