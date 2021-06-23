@@ -2,8 +2,8 @@
    this repository and extract it to any folder on your system.
 2. Copy the bash script `githubwiki` and the phpDocumentor config file `githubwiki.xml` to the folder
    where you have cloned the wiki-repository (here: `<mypath>/phpdoc2githubwiki/wiki/phpdoc2githubwiki.wiki`)
-3. Adapt the githubwiki.xml configuration file according to [this description](#phpdocumentor-configuration).  
-4. Adapt the githubwiki bash script according to [this description](#script-configuration).  
+3. [Adapt the githubwiki.xml configuration file](#phpdocumentor-configuration).  
+4. [Adapt the githubwiki bash script](#script-configuration).  
 
 
 ## phpDocumentor configuration
@@ -93,7 +93,7 @@ A detailed explanation of this xml based file can be found at
 
 ## Script configuration
 
-The bash script `githubwiki` can be used to build the wiki (... it calls phpDocumentor) and to 
+The bash script `githubwiki` can be used to build the wiki calling phpDocumentor and to 
 publish the builded files on www.github.com using the git command line tools
 
 To do so, there also have to been made some supplementations:
@@ -104,20 +104,20 @@ phpdoccmd='[Name of the phpDocumentor command]'
 # the path to the git wiki repository
 wikidir='[path to the local git wiki repository]'
 
-if [ $1 = '-b' ] || [ $1 = '-build' ]; then
-    echo Build github wiki
-    $phpdoccmd run -c githubwiki.xml
-fi
-
-if [ $1 = '-p' ] || [ $1 = '-publish' ]; then
-    echo commit all changes and push to wiki master
-    curdir=$PWD
-    cd $wikidir
-    git pull origin master
-    git add --all
-    git commit -a -m "phpDoc build $(date)"
-    git push origin master
-    cd $curdir
-fi
+...
 ```
+1. `phpdoccmd='[Name of the phpDocumentor command]'`  
+   Specify the command to run the phpDocumentor. (See [Setup phpDocumentor 3](./Setup-phpDocumentor-3))
+2. `wikidir='[path to the local git wiki repository]'`  
+   The root directory of the wiki repository is required to call the Git command 
+   line tools. This can be specified either relative to the current path or absolutely. 
 
+### Usage of the script
+The script can either be called with the parameter -b (-build) to create the wiki or 
+with -p (-publish) to publish the wiki.
+
+> **Important:**  
+> A pull request is carried out before publishing, but if manual changes have been made 
+> in the wiki direct on www.github.com since the last publication with the script, it 
+> is advisable to use github desktop to synchronize the local repository and the wiki 
+> repository in order to Avoid problems when merging.
