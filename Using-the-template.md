@@ -1,15 +1,15 @@
-1. Download the [ZIP](https://github.com/Stefanius67/phpdoc2githubwiki/archive/refs/heads/main.zip) of 
+1. [Download the ZIP](https://github.com/Stefanius67/phpdoc2githubwiki/archive/refs/heads/main.zip) of 
    this repository and extract it to any folder on your system.
 2. Copy the bash script `githubwiki` and the phpDocumentor config file `githubwiki.xml` to the folder
-   where you have cloned the wiki-repository (here: `<mypath>/phpdoc2githubwiki/wiki/phpdoc2githubwiki.wiki`)
+   where you have cloned the wiki-repository (here: `<mypath>/phpdoc2githubwiki/wiki`)  
+   **NOT** in the root of the wiki-repository!
 3. [Adapt the githubwiki.xml configuration file](#phpdocumentor-configuration).  
 4. [Adapt the githubwiki bash script](#script-configuration).  
 
 
 ## phpDocumentor configuration
 
-This is the phpDocumentor configuration file to generate the documentation. 
-The configuration file `githubwiki.xml` must be supplemented as follows:
+Th `githubwiki.xml` is the phpDocumentor configuration file to generate the documentation. 
 ```xml
 <?xml version="1.0" encoding="UTF-8" ?>
 <phpdocumentor
@@ -62,13 +62,13 @@ The configuration file `githubwiki.xml` must be supplemented as follows:
     <template name="[path-to-phpdoc2githubwiki-repository]/template"/>
 </phpdocumentor>
 ```
-
+It must be supplemented as follows:
 1. `<title>`  
    The title for the wiki
 2. `<paths><output>`  
-   replace [Projectname] with the name of your repository.
+   Replace [Projectname] with the name of your repository.
 3. `<paths><cache>`  
-   the setting for the cache directory can be retained. In this case, however, it is strongly 
+   The setting for the cache directory can be retained. In this case, however, it is strongly 
    recommended to include this directory (/ wiki / cache /) in the .gitignore of the main 
    repository as well. Alternatively, a path outside of the repository can be specified here.
 4. `<version><api><source>`  
@@ -85,10 +85,10 @@ The configuration file `githubwiki.xml` must be supplemented as follows:
 7. `<version><api><ignore-tags>`  
    Any number of tags can be specified that should be ignored during scanning.
 8. `<template>`  
-   The full path to the template from this repository have to be specified in the `name`
-   attribute of this element.
+   The full path to the template (path where you have extracted this repository followed
+   by `/template`) have to be specified in the `name` attribute of this element.
 
-A detailed explanation of this xml based file can be found at 
+A more detailed explanation of this xml based file can be found at 
 [docs.phpdoc.org](https://docs.phpdoc.org/3.0/guide/references/configuration.html).  
 
 ## Script configuration
@@ -120,4 +120,8 @@ with -p (-publish) to publish the wiki.
 > A pull request is carried out before publishing, but if manual changes have been made 
 > in the wiki direct on www.github.com since the last publication with the script, it 
 > is advisable to use github desktop to synchronize the local repository and the wiki 
-> repository in order to Avoid problems when merging.
+> repository in order to avoid problems when merging.
+
+For more information about using the git command line tools can be found on 
+**[getting started with git](https://docs.github.com/en/get-started/getting-started-with-git)**
+and **[using git](https://docs.github.com/en/get-started/using-git)**
