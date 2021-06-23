@@ -31,3 +31,15 @@ this specification, all files that are created using this template are placed th
 > do not manually create a page with a title that begins with "Class ", "Trait ", or "Interface ". 
 
 ## Create a custom sidebar
+In order to be able to navigate comfortably and clearly within the wiki, it is advisable 
+to create a custom sidebar. In contrast to the standard 'Pages' pane at the top right (in 
+which all pages are listed alphabetically), a custom sidebar allows you to determine the 
+structure, order and content yourself. To avoid overwriting an existing sidebar, only a 
+template (`Class--Reference-Sidebar.md`) is created that contains the overview in a nested 
+list. To use this, the part you want can simply be copied from the template file to the 
+`_Sidebar.md` file (Or just rename the template, if no custom sidebar has been created so far).
+
+Any links to other pages (or to certain anchors there) can be inserted in the manually created 
+part of the sidebar. See 
+[References inside the wiki](./Create-a-github-wiki-for-your-repository#references-inside-the-wiki) 
+for more information.
