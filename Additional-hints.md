@@ -43,3 +43,27 @@ Any links to other pages (or to certain anchors there) can be inserted in the ma
 part of the sidebar. See 
 [References inside the wiki](./Create-a-github-wiki-for-your-repository#references-inside-the-wiki) 
 for more information.
+
+## Images from the source code docBlock
+A description can often be made much more understandable or clearer by adding an image.
+
+As an extension of the phpDoc standard, this template supports the insertion of images
+within a class docBlock using an custom tag.
+```php
+/**
+ * This is the summary of myClass.
+ *
+ * Followed by a more detailed description
+ * of multiple lines...
+ *
+ * @SKienImage myClassImage.png
+ */
+class myClass
+{
+}
+```
+Using the tag `@SkienImage` followed by the filename (without directory) will insert
+the specified image after the class description. The image must be in the subdirectory 
+`images` of the wiki repository.
+
+(see [Embedding of graphics in a wiki-page](./Create-a-github-wiki-for-your-repository#embedding-of-graphics-in-a-wiki-page))
