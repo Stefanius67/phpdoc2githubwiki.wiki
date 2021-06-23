@@ -1,0 +1,1 @@
+Here are some additional hints helping you when editing your wiki.
