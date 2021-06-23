@@ -1,9 +1,10 @@
-Here are some additional hints to help you edit your wiki.
+Here are some additional hints to help you create, edit and maintain your wiki.
 
 ## Files created by phpDocumentor
-As already explained under 'The structure of a github wiki', all wiki pages should be 
-located in the root of the repository. In accordance with this specification, all files 
-that are created using this template are placed in the root directory.
+As already explained under 
+['The structure of a github wiki'](./Create-a-github-wiki-for-your-repository#the-structure-of-a-github-wiki), 
+all wiki pages should be located in the root of the repository. In accordance with 
+this specification, all files that are created using this template are placed there.
 
 **The following files are created:**
 - `Class--Reference.md`  
