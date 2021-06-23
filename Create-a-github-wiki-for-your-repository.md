@@ -74,7 +74,7 @@ user-specific sidebar has been defined, the *Pages* pane is collapsed by default
 ## References inside the wiki
 
 To build a references inside a document to another page in the wiki just use the
-filename ('-' instead of spaces but **WITHOUT** extension):
+title of that page ('-' instead of spaces but **don't use** any extension):
 ```markdown
 [A Special description](./A-Special-description)
 ```
@@ -82,7 +82,23 @@ will output a link with the text *'A Special description'* and the href
 `A-Special-description.md`. This referencing can also be used in the `_Sidebar.md`.
 
 ### Reference to an anchor
-**!! TODO !!**
+Markdown automatically creates an anchor for each heading (independent from the level) 
+consists of the header text in lowercase where spaces replaced by a '-' sign. Thus, it 
+is possible to insert a link to a header in the same document like following:
+```markdown
+[Header on the same page](#header-on-the-same-page)
+```
+This will result in a link to the header 'Header on the same page' in the current Document.
+
+The same mechanism works to link to an anchor on another page of the wiki:
+```markdown
+[Header on the other page](./The-other-page#header-on-the-other-page)
+```
+Note that the file extension must also be omitted here!
+
+> **Keep always in mind**  
+> Changing the title of a wiki page or a heading within a page can lead to broken links, 
+> but unfortunately there is no automatic method to search the wiki for broken links. 
 
 ## Embedding of graphics in a wiki page
 
