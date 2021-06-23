@@ -6,3 +6,4 @@
     * [Embedding images](./Create-a-github-wiki-for-your-repository#embedding-of-graphics-in-a-wiki-page)
   * [Setup phpDocumentor 3](./Setup-phpDocumentor-3)
   * [Using the template](./Using-the-template)
+  * [Additional hints](./Additional-hints)
