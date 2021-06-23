@@ -38,7 +38,7 @@ After cloned it once, we can open the *github desktop app* and add the repositor
 with `File - add local repository`. From now we can perform any operations 
 (fetch, commit, pull, push,...) within the App.
 
-### The structure of a github wiki
+## The structure of a github wiki
 
 Although github-wiki supports other formats, I will only deal with the Markdwon 
 format at this point, as this format is generated with the template presented here. 
@@ -71,7 +71,7 @@ in alphabetical order in the *Pages* pane on the right of the wiki. As soon as a
 user-specific sidebar has been defined, the *Pages* pane is collapsed by default. 
 
 
-### References inside the wiki
+## References inside the wiki
 
 To build a references inside a document to another page in the wiki just use the
 filename ('-' instead of spaces but **WITHOUT** extension):
@@ -81,7 +81,10 @@ filename ('-' instead of spaces but **WITHOUT** extension):
 will output a link with the text *'A Special description'* and the href 
 `A-Special-description.md`. This referencing can also be used in the `_Sidebar.md`.
 
-### Embedding of graphics in a wiki page
+### Reference to an anchor
+**!! TODO !!**
+
+## Embedding of graphics in a wiki page
 
 In principle, graphics from any absolute source can be included, but it is more 
 interesting to include graphics that are part of the documentation.
