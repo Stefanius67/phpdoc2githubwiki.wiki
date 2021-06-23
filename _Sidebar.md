@@ -11,4 +11,4 @@
   * [Additional hints](./Additional-hints)
     * [Files created by phpDocumentor](./Additional-hints#files-created-by-phpdocumentor)
     * [Create a custom sidebar](./Additional-hints#create-a-custom-sidebar)
-    * [Images from the source code docBlock](./Additional-hints/_edit#images-from-the-source-code-docblock)
+    * [Images from the source code docBlock](./Additional-hints#images-from-the-source-code-docblock)
