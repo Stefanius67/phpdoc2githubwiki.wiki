@@ -1,11 +1,11 @@
 Open the repository you want to create a wiki for on https://github.com and 
 navigate to the wiki page:
 
-> ![wiki1](./images/createwiki1.png)
+![wiki1](./images/createwiki1.png)
 
 To set up the wiki we have to create the first page inside our repository:
 
-> ![wiki2](./images/createwiki2.png)
+![wiki2](./images/createwiki2.png)
 
 A github wiki for a repository is nothing other than a special repository
 that can be accessed with desktop tools as well. The name of this repository 
