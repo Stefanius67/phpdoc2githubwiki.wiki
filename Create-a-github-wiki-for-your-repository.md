@@ -85,9 +85,10 @@ will output a link with the text *'A Special description'* and the href
 `A-Special-description.md`. This referencing can also be used in the `_Sidebar.md`.
 
 ### Reference to an anchor
-Markdown automatically creates an anchor for each heading (independent from the level) 
-consists of the header text in lowercase where spaces replaced by a '-' sign. Thus, it 
-is possible to insert a link to a header in the same document like following:
+The github Markdown parser automatically creates an anchor for each heading 
+(independent from the level) consists of the header text in lowercase where spaces 
+replaced by a '-' sign. Thus, it is possible to insert a link to a header in the same 
+document like following:
 ```markdown
 [Header on the same page](#header-on-the-same-page)
 ```
@@ -99,7 +100,7 @@ The same mechanism works to link to an anchor on another page of the wiki:
 ```
 Note that the file extension must also be omitted here!
 
-> **Keep always in mind**  
+> **Keep always in mind:**  
 > Changing the title of a wiki page or a heading within a page can lead to broken links, 
 > but unfortunately there is no automatic method to search the wiki for broken links. 
 
