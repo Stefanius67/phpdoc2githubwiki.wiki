@@ -14,7 +14,7 @@ corresponds to the name of the main repository with the extension `.wiki`
 Repository: https://github.com/Stefanius67/phpdoc2githubwiki
 Wiki:       https://github.com/Stefanius67/phpdoc2githubwiki.wiki
 ```
-Unfortunately, the current github desktop app comes up with error 'Sorry, I
+Unfortunately, the current ***github desktop app*** comes up with error 'Sorry, I
 can't find any repository matching ...' when trying to clone a github wiki. 
 So we have to clone it from the command line:
 
@@ -34,9 +34,12 @@ So we have to clone it from the command line:
     git clone https://github.com/Stefanius67/phpdoc2githubwiki.wiki`
     ```
     
-After cloned it once, we can open the *github desktop app* and add the repository 
+After cloned it once, we can open the ***github desktop app*** and add the repository 
 with `File - add local repository`. From now we can perform any operations 
 (fetch, commit, pull, push,...) within the App.
+
+> A description, how to install on linux can be found on 
+> https://meshworld.in/install-github-desktop-on-ubuntu-20-04-or-ubuntu-based-distributions/
 
 ## The structure of a github wiki
 
