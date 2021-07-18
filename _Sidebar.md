@@ -7,6 +7,7 @@
   * [Using the template](./Using-the-template)
     * [phpDocumentor configuration](./Using-the-template#phpdocumentor-configuration)
     * [Script configuration](./Using-the-template#script-configuration)
+    * [Store or cache the github credentials](./Store-or-cache-the-github-credentials)
   * [Additional hints](./Additional-hints)
     * [Files created by phpDocumentor](./Additional-hints#files-created-by-phpdocumentor)
     * [Create a custom sidebar](./Additional-hints#create-a-custom-sidebar)
