@@ -125,3 +125,16 @@ with -p (-publish) to publish the wiki.
 For more information about using the git command line tools can be found on 
 **[getting started with git](https://docs.github.com/en/get-started/getting-started-with-git)**
 and **[using git](https://docs.github.com/en/get-started/using-git)**
+
+
+### Store or cache the github credentials
+When using the script to publish the wiki, Git will need credentials from the user in order to perform
+the **push** operation. To Inputting the same credentials over and over can be a frustrating experience 
+for the user.
+
+In order not to have to constantly enter the credentials, it is advisable to save or at least cache 
+them using the github credential manager. A description of the various options can be found under 
+the following link:
+ 
+[Storing git credentials with git credential helper](https://techexpertise.medium.com/storing-git-credentials-with-git-credential-helper-33d22a6b5ce7)
+
