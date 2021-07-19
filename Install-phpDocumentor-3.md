@@ -6,8 +6,8 @@ users to write their own templates much easier than the version(s) before.
 
 ## Download current version
 
-Download `phpDocumentor.phar` file of the latest release from https://github.com/phpDocumentor/phpDocumentor/releases.
-(scroll to the bottom of the page).
+Download `phpDocumentor.phar` file of the latest release from https://github.com/phpDocumentor/phpDocumentor/releases/tag/v3.0.0.
+(scroll to the end of the section and open the 'assets').
 1. On a Linux machine:  
    Move the phar file to any folder so it is accessible system-wide (for more info see : 
    [unix.stackexchange.com](https://unix.stackexchange.com/questions/36871/where-should-a-local-executable-be-placed)), 
