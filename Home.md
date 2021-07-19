@@ -1,4 +1,4 @@
-test This template for **phpDocumentor 3** can be used to generate the markdown files 
+This template for **phpDocumentor 3** can be used to generate the markdown files 
 for a github wiki.
 
 Guided by the motto of phpDocumentor
