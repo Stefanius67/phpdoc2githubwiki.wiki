@@ -71,13 +71,9 @@ Returns an instanced CLICommander object
 CLICommander destructor.
 
 ```php
-public CLICommander::__destruct() : mixed
-
+public CLICommander::__destruct()
 ```
 Reset the terminal and closes open sockets
-
-
-**Return Type:** *mixed*
 
 
 
