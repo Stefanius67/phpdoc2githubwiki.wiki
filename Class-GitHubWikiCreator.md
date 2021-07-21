@@ -45,10 +45,13 @@ public GitHubWikiCreator::__construct(\lordgnu\CLICommander\CLICommander $oCli)
 Run the builder
 
 ```php
-public GitHubWikiCreator::run() : void
+public GitHubWikiCreator::run() : bool
 
 ```
 
+
+
+**Return Type:** *bool*
 
 
 
