@@ -177,11 +177,11 @@ print_r($cli->GetArguments());
 ?>
 OUTPUT:
 array(
-	'v'	=>	1,
-	'a'	=>	1,
-	'd'	=>	1,
-	'file'	=>	'myFile.php',
-	0	=>	'myFile.php'
+ 'v' =>  1,
+ 'a' =>  1,
+ 'd' =>  1,
+ 'file'  =>  'myFile.php',
+ 0   =>  'myFile.php'
 )
 </code>
 
