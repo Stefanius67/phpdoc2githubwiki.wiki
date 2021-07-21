@@ -1,6 +1,6 @@
 
   * [Home](./Home)
-  * [GitHubWikii Creator Reference](./Class--Reference)
+  * [GitHubWiki Creator Reference](./Class--Reference)
     * \SKien\Config
 
       * Classes

@@ -1,4 +1,4 @@
-# GitHubWikii Creator
+# GitHubWiki Creator
 
 
 ### Namespace: \SKien\Config
