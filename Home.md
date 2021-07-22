@@ -6,7 +6,7 @@ github goes one step further with its wiki and provides code and documentation
 to keep at one central location. It gives the possibility of creating a clear 
 documentation with simple means.
 
-For that purposes this package containing following parts:
+To support this approach and to automate it where it is possible (and also makes sense) this package containing following parts:
 - a template for phpDocumentor 3 that can be used to generate the class reference for a project as markdown files in the format, a github wiki  (...such as this one) use it.
 - a PHP CLI script that covers all steps to build and publish the wiki using this template (also available as PHAR).
 - bash scripts (In the case, for any reason, you want to complete the required steps separately...)
