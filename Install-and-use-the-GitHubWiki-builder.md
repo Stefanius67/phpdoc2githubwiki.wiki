@@ -1,4 +1,4 @@
-> **It should be noted:**  
+> **Note:**  
 > When using the CLI GitHubWiki builder it is highly recommended to [Store or the github credentials](./Store-or-cache-the-github-credentials) to prevent the github access data from being queried interactively by the user during the creation process! 
 
 ## Install the builder
@@ -125,7 +125,7 @@ This path can be absolute or relative to the current working directory.
 Both phpDocumentor and the GitHubWiki builder create some temporary files wherefore a path must be specified. 
 Default value is 'cache' in the current working directory. If the folder doesn't exist, the builder try to create it.
 
-> **Keep in mind:**
+> **Keep in mind:**  
 > If this path is located inside your project directory, don't forget to add it to your `.gitignore` file!
 
 #### Project path
@@ -134,4 +134,18 @@ project just leave this path empty!
 
 The following information in the `source` section relates to this path. 
 
+### Source files to be scaned
+Any number of directories or files either with absolute path information or relative to the 
+[project path](#project-path). This list is passed to the phpDocumentor. If an 
+[external configuration file](#external-phpdocumentor-configuration) was specified for the phpDocumentor, 
+these settings will be ignored! 
 
+### Content/scope of the wiki to be generated
+In this section you can control which phpDoc elements should be included in the wiki. This generally 
+depends on the target group the wiki is aimed at.
+
+For users of the project the settings `public` and/or `api` are most useful, is it aimed to other 
+programmers, it usually make sense to in addition to include `protected` or further levels (`private`, `internal`, `hidden`).
+
+### Docblock tags to be ignored
+Speccify the docBlock tags that should be ignored. This can be any number of tags.
