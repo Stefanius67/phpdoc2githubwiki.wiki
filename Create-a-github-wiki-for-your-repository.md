@@ -14,23 +14,23 @@ corresponds to the name of the main repository with the extension `.wiki`
 Repository: https://github.com/Stefanius67/phpdoc2githubwiki
 Wiki:       https://github.com/Stefanius67/phpdoc2githubwiki.wiki
 ```
-Unfortunately, the current ***github desktop app*** comes up with error 'Sorry, I
-can't find any repository matching ...' when trying to clone a github wiki. 
+Unfortunately, the current ***github desktop app*** comes up with the error *'Sorry, I
+can't find any repository matching ...'* when trying to clone a github wiki. 
 So we have to clone it from the command line:
 
-1. create subdirectory 'wiki' (or any other prefered name...) on your local machine
-    ```bash
+1. create a subdirectory 'wiki' (or any other prefered name...) on your local machine
+    ```bat
     mkdir wiki
     ```
 2. If this directory is inside the local path of the repository, the wiki is for, 
-   **don't forget** to add the creatged wiki-repository directory (here 
+   **don't forget** to add the created wiki-repository directory (here 
    `<mypath>/phpdoc2githubwiki/wiki/phpdoc2githubwiki.wiki`) to the .gitignore file.
 3. change to the directory
-    ```bash
+    ```bat
     cd wiki
     ```
 4. clone the wiki with following command: 
-    ```bash
+    ```bat
     git clone https://github.com/Stefanius67/phpdoc2githubwiki.wiki`
     ```
     
@@ -38,8 +38,9 @@ After cloned it once, we can open the ***github desktop app*** and add the repos
 with `File - add local repository`. From now we can perform any operations 
 (fetch, commit, pull, push,...) within the App.
 
-> A description, how to install on linux can be found on 
-> https://meshworld.in/install-github-desktop-on-ubuntu-20-04-or-ubuntu-based-distributions/
+> **github desktop app**  
+> - A description, how to install on linux can be found on [https://meshworld.in](https://meshworld.in/install-github-desktop-on-ubuntu-20-04-or-ubuntu-based-distributions)
+> - For windows or MacOS the download can be found at [https://docs.github.com](https://docs.github.com/en/desktop/installing-and-configuring-github-desktop/installing-and-authenticating-to-github-desktop/installing-github-desktop)
 
 ## The structure of a github wiki
 
