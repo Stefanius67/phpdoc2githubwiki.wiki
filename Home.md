@@ -22,8 +22,11 @@ that was created with the help of phpDocumentor.
 In this way, detailed and complete documentation can be managed and made available 
 at a common location.
 
-
 An extensive example for such a combined wiki can be found at 
 [FormGenerator](https://github.com/Stefanius67/Formgenerator/wiki) repository.
+
+> **Note:**  
+> Both phpDocumentor and the GitHubWiki builder require a correctly installed and configured PHP CLI environment. 
+
 
 * continue with **[Create a wiki](./Create-a-github-wiki-for-your-repository)**
