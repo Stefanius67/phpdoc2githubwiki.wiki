@@ -1,13 +1,17 @@
-This template for **phpDocumentor 3** can be used to generate the markdown files 
-for a github wiki.
-
-Guided by the motto of phpDocumentor
+### Guided by the motto of phpDocumentor
 
 > ***'Because code and documentation are meant to be together'***
 
 github goes one step further with its wiki and provides code and documentation 
 to keep at one central location. It gives the possibility of creating a clear 
 documentation with simple means.
+
+For that purposes this package containing following parts:
+- a template for phpDocumentor 3 that can be used to generate the class reference for a project as markdown files in the format, a github wiki  (...such as this one) use it.
+- a PHP CLI script that covers all steps to build and publish the wiki using this template (also available as PHAR).
+- bash scripts (In the case, for any reason, you want to complete the required steps separately...)
+  - to make the needed calls to phpDocumentor
+  - to perform git actions to the underlaying repository
 
 When a Github wiki is used in conjunction with phpDocumentor, you can write manual 
 documentation that cannot be generated from source code (e.g. a description of a 
@@ -18,7 +22,8 @@ that was created with the help of phpDocumentor.
 In this way, detailed and complete documentation can be managed and made available 
 at a common location.
 
-An example for such a combined wiki can be found at 
+
+An extensive example for such a combined wiki can be found at 
 [FormGenerator](https://github.com/Stefanius67/Formgenerator/wiki) repository.
 
 * continue with **[Create a wiki](./Create-a-github-wiki-for-your-repository)**
