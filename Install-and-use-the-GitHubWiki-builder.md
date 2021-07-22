@@ -32,7 +32,8 @@ The builder can be executet from the root of your project by calling `githubwiki
 |`--verbose  -v`       | More detailed output |
 
 > **Note:**  
-> All command line options can also be specified in [the configuration file](#the-configuration-file).
+> All command line options can also be specified in [the configuration file](#the-configuration-file).  
+> Command line arguments overwrite settings from the configuration file!
 
 ### Alternative configuration file
 If no config file is specified, the builder searches for githubwiki.xmml in the current working directory. If 
@@ -49,6 +50,58 @@ must be set here.
 (default value: `phpDocumentor.phar`)
 
 ### The path to the wiki
-The path where the wiki is located. (se [Create a github wiki for your repository](./Create-a-github-wiki-for-your-repository)).
+The path where the wiki is located. (see [Create a github wiki for your repository](./Create-a-github-wiki-for-your-repository)).
 This path can be absolute or relative to the current working directory.
+
+## The configuration file
+Within the XML configuration file for the builder all options (including the configuration for phpDocumentor) can be specified.
+```xml
+<?xml version="1.0" encoding="UTF-8" ?>
+<githubwiki>
+	<!-- Title of the wiki to create -->
+    <title>Title of my wiki</title>
+
+	<!-- some options for the builder -->
+	<options>
+		<quiet>false</quiet>
+		<verbose>true</verbose>
+		<debug>false</debug>
+		<norun>false</norun>
+	</options>
+	
+	<!-- general settings for phpDocumentor -->
+	<phpdoc>
+		<command>phpdoc30</command>
+		<config>MyPhpDoc.xml</config>
+		<template>Path-to-my-template</template>
+	</phpdoc>
+
+	<!-- path settings -->
+    <paths>
+        <output>Path-to-my-template</output>
+        <cache>Path-to-create-cache</cache>
+        <project>Path-to-the-project-files</project>
+    </paths>
+	
+	<!-- source files to be scaned -->
+	<source>
+		<path>SKien/GitHubWiki</path>
+		<path>SKien/Config</path>
+		<path>lordgnu/CLICommander</path>
+	</source>
+
+	<!-- Content/scope of the wiki to be generated -->
+	<visibilities>
+		<visibility>public</visibility>
+	</visibilities>            
+	
+	<!-- docblock tags to be ignored -->
+	<ignore-tags>
+		<ignore-tag>author</ignore-tag>
+		<ignore-tag>version</ignore-tag>
+		<ignore-tag>copyright</ignore-tag>
+		<ignore-tag>codeCoverageIgnore</ignore-tag>
+	</ignore-tags>
+</githubwiki>
+```
 
