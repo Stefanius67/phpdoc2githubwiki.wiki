@@ -1,15 +1,15 @@
-1. [Download the ZIP](https://github.com/Stefanius67/phpdoc2githubwiki/archive/refs/heads/main.zip) of 
+1. [Download the latest version](https://github.com/Stefanius67/phpdoc2githubwiki/archive/refs/tags/v1.0.0.zip) of 
    this repository and extract it to any folder on your system.
-2. Copy the bash script `githubwiki` and the phpDocumentor config file `githubwiki.xml` to the folder
+2. Copy the bash script `githubwiki` and the phpDocumentor config file `phpdoc.xml` from `bash` to the folder
    where you have cloned the wiki-repository (here: `<mypath>/phpdoc2githubwiki/wiki`)  
-   **NOT** in the root of the wiki-repository!
-3. [Adapt the githubwiki.xml configuration file](#phpdocumentor-configuration).  
+   **do NOT** the files to the root of the wiki-repository!
+3. [Adapt the phpdoc.xml configuration file](#phpdocumentor-configuration).  
 4. [Adapt the githubwiki bash script](#script-configuration).  
 
 
 ## phpDocumentor configuration
 
-Th `githubwiki.xml` is the phpDocumentor configuration file to generate the documentation. 
+Th `phpdoc.xml` is the phpDocumentor configuration file to generate the documentation. 
 ```xml
 <?xml version="1.0" encoding="UTF-8" ?>
 <phpdocumentor
@@ -113,8 +113,11 @@ wikidir='[path to the local git wiki repository]'
    line tools. This can be specified either relative to the current path or absolutely. 
 
 ### Usage of the script
-The script can either be called with the parameter -b (-build) to create the wiki or 
-with -p (-publish) to publish the wiki.
+The script can either be called with following parameter:
+- `bash githubwiki -s` (or `-sync`) to sync the local repo with the remote bofore build
+- `bash githubwiki -b` (or `-build`) build the wiki markdown using phpDocumentor
+- `bash githubwiki -p` (or `-publish`) publish the wiki
+- `bash githubwiki -a` (or `-all`) perform the sync, build and publish steps in one call
 
 > **Important:**  
 > A pull request is carried out before publishing, but if manual changes have been made 
@@ -125,16 +128,3 @@ with -p (-publish) to publish the wiki.
 For more information about using the git command line tools can be found on 
 **[getting started with git](https://docs.github.com/en/get-started/getting-started-with-git)**
 and **[using git](https://docs.github.com/en/get-started/using-git)**
-
-
-### Store or cache the github credentials
-When using the script to publish the wiki, Git will need credentials from the user in order to perform
-the **push** operation. To Inputting the same credentials over and over can be a frustrating experience 
-for the user.
-
-In order not to have to constantly enter the credentials, it is advisable to save or at least cache 
-them using the github credential manager. A description of the various options can be found under 
-the following link:
- 
-[Storing git credentials with git credential helper](https://techexpertise.medium.com/storing-git-credentials-with-git-credential-helper-33d22a6b5ce7)
-
