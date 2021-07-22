@@ -69,9 +69,10 @@ Within the XML configuration file for the builder all options (including the con
     
     <!-- source files to be scaned -->
     <source>
-        <path>SKien/GitHubWiki</path>
-        <path>SKien/Config</path>
-        <path>lordgnu/CLICommander</path>
+        <path>[First File or directory to scan]</path>
+        <path>[Second File or directory to scan]</path>
+        <path>[...]</path>
+        <path>[n-th File or directory to scan]</path>
     </source>
 
     <!-- Content/scope of the wiki to be generated -->
