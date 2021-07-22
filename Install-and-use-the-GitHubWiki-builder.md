@@ -19,4 +19,37 @@
        php %~dp0githubwiki.phar %*  
        ```
      - [Add the folder to the system path](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10).
-3. The builder is now available in the commandline from anywhere in the system via `githubwiki [options]`.
+3. The builder is now available in the command line from anywhere in the system via `githubwiki [options]`.
+
+## Using the builder
+The builder can be executet from the root of your project by calling `githubwiki [options]`:
+| Option               | Description |
+|:---                  |:---  |
+|`--config [path]`     | [Alternative configuration file](#alternative-configuration-file) |
+|`--title [text]`      | [Title of the wiki](#title-of-the-wiki) |
+|`--phpdoc [command]`  | [The command to launch phpDocumentor](#the-command-to-launch-phpDocumentor) |
+|`--wiki [path]`       | [The path to the wiki](#the-path-to-the wiki) |
+|`--help     -h`       | Display this help message |
+|`--quiet    -q`       | Do not output any message |
+|`--verbose  -v`       | More detailed output |
+
+> **Note:**  
+> All command line options can also be specified in [the configuration file](#the-configuration-file).
+
+### Alternative configuration file
+If no config file is specified, the builder searches for githubwiki.xmml in the current working directory. If 
+that file dosn't exist, only command line arguments and default values are used.
+
+### Title of the wiki
+Specify the title that is used inside the generated class reference. If the title contain blanks you have to 
+set it into double quotes.
+
+### The command to launch phpDocumentor
+If the `phpDocumentor.phar` was renamed [during the installation](./Install-phpDocumentor-3), this changed name 
+must be set here.
+
+(default value: `phpDocumentor.phar`)
+
+### The path to the wiki
+
+
