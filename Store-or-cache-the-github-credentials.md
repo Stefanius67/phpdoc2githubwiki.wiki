@@ -5,4 +5,4 @@ In order not to have to constantly enter the credentials, it is advisable to sav
 [Storing git credentials with git credential helper](https://techexpertise.medium.com/storing-git-credentials-with-git-credential-helper-33d22a6b5ce7)
 
 > **Git credential manager core**  
-> more conveniant may be this solution: https://github.blog/2020-07-02-git-credential-manager-core-building-a-universal-authentication-experience/
+> More convenient may be this solution: https://github.blog/2020-07-02-git-credential-manager-core-building-a-universal-authentication-experience/
