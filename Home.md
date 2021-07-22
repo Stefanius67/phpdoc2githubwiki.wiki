@@ -2,9 +2,7 @@
 
 > ***'Because code and documentation are meant to be together'***
 
-github goes one step further with its wiki and provides code and documentation 
-to keep at one central location. It gives the possibility of creating a clear 
-documentation with simple means.
+github goes one step further with its wiki concept and gives developers the ability to manage code and documentation at one central location. Based on easily editable formats (among others, Markdown), it offers a platform to create clear documentation with simple means.
 
 To support this approach and to automate it where it is possible (and also makes sense) this package containing following parts:
 - a template for phpDocumentor 3 that can be used to generate the class reference for a project as markdown files in the format, a github wiki  (...such as this one) use it.
