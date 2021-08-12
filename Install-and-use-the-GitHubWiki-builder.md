@@ -1,5 +1,5 @@
 > **Note:**  
-> When using the CLI GitHubWiki builder it is highly recommended to [Store or the github credentials](./Store-or-cache-the-github-credentials) to prevent the github access data from being queried interactively by the user during the creation process! 
+> When using the CLI GitHubWiki builder it is highly recommended to [Store or cache the github credentials](./Store-or-cache-the-github-credentials) to prevent the github access data from being queried interactively by the user during the creation process! 
 
 ## Install the builder
 1. Download the latest version of the [githubwiki.phar](https://github.com/Stefanius67/phpdoc2githubwiki/releases/download/v1.0.0/githubwiki.phar)

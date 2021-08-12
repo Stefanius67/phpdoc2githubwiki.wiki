@@ -13,7 +13,7 @@ this template so far.
      - Ensure, the file is executable:  
        `sudo chmod +x phpDocumentor`
      - If necessary, you can rename the file in order to shorten the call or to be able to run different versions on the same machine (e.g. phpdoc30). 
-2. On a windows machine:  
+   - On a windows machine:  
      - Move the file to any decided folder.
      - Create the batch file `phpDocumentor.bat` in that folder with following content:
        ```bat
