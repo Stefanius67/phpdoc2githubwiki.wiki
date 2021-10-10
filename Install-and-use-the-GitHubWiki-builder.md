@@ -112,7 +112,7 @@ to be ignored that are specified in the configuration for the builder are thus i
 The value can contain any path absolute or relative to the working directory.
 
 #### External phpDocumentor template
-In normal use (templateis empty or missing), the builder creates the latest template in the cache path. 
+In normal use (this setting is empty or missing), the builder creates the latest template in the cache path. 
 If you have made some modifications to this template an external can be specified here. The path can be 
 absolute or relative to the working directory.
 
