@@ -1,7 +1,7 @@
 When using the builder or the script to publish the wiki, Git will need the GitHub credentials from the user in order to perform the **push** operation. 
 
 > **Important:**  
-> For security reasons, GitHub has deactivated the username and password authentication method in August 2021. [Read more from GitHub about deprecating password authentication](https://developer.github.com/changes/2020-02-14-deprecating-password-auth/).
+> For security reasons, GitHub has deactivated the username and password authentication method. [Read more from GitHub about deprecating password authentication](https://developer.github.com/changes/2020-02-14-deprecating-password-auth/).
 
 Since the login with access token in the command line is very cumbersome (the token is a long complex string of characters ...) I recommend using the ['Git-Credential-Manager-Core'](https://github.com/microsoft/Git-Credential-Manager-Core) component to log in simplify. 
 
